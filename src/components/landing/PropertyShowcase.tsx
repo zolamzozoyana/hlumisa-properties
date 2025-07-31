@@ -3,6 +3,16 @@ import PropertyCard from './PropertyCard';
 const properties = [
   {
     imageUrl: 'https://placehold.co/600x400.png',
+    imageHint: 'small house',
+    address: 'Wells Estate',
+    price: 'R180,000',
+    type: 'House',
+    bedrooms: 2,
+    bathrooms: 1,
+    sqft: 75,
+  },
+  {
+    imageUrl: 'https://placehold.co/600x400.png',
     imageHint: 'modern house exterior',
     address: '123 Ocean View Drive, Camps Bay',
     price: 'R15,500,000',
