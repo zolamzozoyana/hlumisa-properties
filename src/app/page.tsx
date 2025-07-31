@@ -6,12 +6,12 @@ import ContactSection from '@/components/landing/ContactSection';
 
 export default function Home() {
   return (
-    <div className="flex flex-col">
+    <main>
       <Hero />
       <SearchFilter />
       <ValueProposition />
       <PropertyShowcase />
       <ContactSection />
-    </div>
+    </main>
   );
 }
