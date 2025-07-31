@@ -29,7 +29,7 @@ const ValueProposition = () => {
     <section id="why-us" className="py-16 sm:py-24 bg-background">
       <div className="container">
         <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl font-bold font-headline">Why Choose Hlumisa Homes?</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold font-headline">Why Choose Hlumisa Properties?</h2>
           <p className="mt-4 max-w-2xl mx-auto text-muted-foreground">We are committed to making your dream of homeownership a reality.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

@@ -9,7 +9,7 @@ const Hero = () => {
             Find Your Foundation, Build Your Future.
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground">
-            At Hlumisa Homes, we don't just sell properties; we help you discover the perfect place to grow, create, and live your story.
+            At Hlumisa Properties, we don't just sell properties; we help you discover the perfect place to grow, create, and live your story.
           </p>
           <div className="mt-10 flex justify-center gap-x-4">
             <Button asChild size="lg" className="bg-accent hover:bg-accent/90 text-accent-foreground">

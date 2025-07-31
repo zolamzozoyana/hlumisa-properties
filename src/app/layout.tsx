@@ -5,7 +5,7 @@ import Footer from '@/components/layout/Footer';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Hlumisa Homes',
+  title: 'Hlumisa Properties',
   description: 'Find your next home with Hlumisa Properties.',
 };
 
