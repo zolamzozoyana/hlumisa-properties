@@ -4,7 +4,7 @@ import Link from 'next/link';
 const Hero = () => {
   return (
     <section className="relative bg-secondary/30">
-        <div className="container py-24 sm:py-32 lg:py-40 text-center">
+        <div className="container mx-auto py-24 sm:py-32 lg:py-40 text-center">
           <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold font-headline tracking-tight">
             Find Your Foundation, Build Your Future.
           </h1>
@@ -16,7 +16,7 @@ const Hero = () => {
               <Link href="#properties">Explore Listings</Link>
             </Button>
             <Button asChild size="lg" variant="outline">
-              <Link href="#contact">Get In Touch</Link>
+              <Link href="https://forms.gle/C2AhP7LtypsciuGG9" target="_blank">Get In Touch</Link>
             </Button>
           </div>
         </div>
